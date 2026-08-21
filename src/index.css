@@ -1,0 +1,397 @@
+/* MiniChat Web - WhatsApp 3-Column Desktop Layout Design System */
+
+:root {
+  /* Fonts */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Global Radius & Transitions */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s ease;
+
+  /* Status Colors */
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --danger-bg: #FEE2E2;
+}
+
+/* ------------------------------------------------------------- */
+/* Mode: LIGHT (Soft Pastel Base with 3-Column WhatsApp Layout)  */
+/* ------------------------------------------------------------- */
+
+/* Preset 1: Blossom Pink */
+[data-theme="light"][data-preset="blossom"],
+[data-theme="light"], :root {
+  --bg-app: #EAD3DC;          /* Dasar halaman teduh matte */
+  --bg-top-bar: #D45277;
+  --bg-nav-rail: #EFE1E7;     /* Kolom 1: Nav Rail Ramping */
+  --bg-sidebar: #F6EFF2;      /* Kolom 2: Daftar Chat */
+  --bg-card: #F8F2F5;
+  --bg-chat: #E8D5DD;         /* Kolom 3: Ruang Obrolan dengan kontras lembut */
+  --bg-header: #F6EFF2;
+  --bg-input: #ECE0E6;
+  --bg-hover: #EBE0E5;
+  --bg-active: #DFCDD5;
+  --bg-chip: #EBE0E5;
+  --bg-chip-active: #D45277;
+  --text-chip-active: #FFFFFF;
+
+  --primary: #D45277;
+  --primary-hover: #C03E63;
+  --primary-light: #FFB1C8;
+  --primary-container: #F6E2E9;
+  --primary-text-on: #FFFFFF;
+
+  --bg-bubble-me: #D45277;
+  --bg-bubble-them: #FFFFFF;
+  --text-bubble-me: #FFFFFF;
+  --text-bubble-them: #1F1116;
+
+  --text-primary: #1F1116;
+  --text-secondary: #5E3D48;
+  --text-muted: #87626F;
+  --text-inverse: #FFFFFF;
+
+  --border: #D6BAC3;
+  --border-strong: #C59DAA;
+  --border-subtle: #E4D0D8;
+
+  --shadow-sm: 0 1px 3px rgba(212, 82, 119, 0.10);
+  --shadow-md: 0 4px 12px rgba(212, 82, 119, 0.14);
+  --shadow-lg: 0 8px 24px rgba(212, 82, 119, 0.18);
+}
+
+/* Preset 2: Sage Green (Soft Organic Sage, Eye-Friendly Off-White) */
+[data-theme="light"][data-preset="sage"] {
+  --bg-app: #D4E4DA;
+  --bg-top-bar: #16A34A;
+  --bg-nav-rail: #DEECE3;
+  --bg-sidebar: #EDF5F0;
+  --bg-card: #EFF7F2;
+  --bg-chat: #D5E8DD;
+  --bg-header: #EDF5F0;
+  --bg-input: #D9EAE0;
+  --bg-hover: #DBEAE1;
+  --bg-active: #CCE0D3;
+  --bg-chip: #D9EAE0;
+  --bg-chip-active: #16A34A;
+  --text-chip-active: #FFFFFF;
+
+  --primary: #16A34A;
+  --primary-hover: #15803D;
+  --primary-light: #86EFAC;
+  --primary-container: #D8EDE0;
+  --primary-text-on: #FFFFFF;
+
+  --bg-bubble-me: #16A34A;
+  --bg-bubble-them: #FFFFFF;
+  --text-bubble-me: #FFFFFF;
+  --text-bubble-them: #0E2316;
+
+  --text-primary: #0E2316;
+  --text-secondary: #2D4836;
+  --text-muted: #52735D;
+  --text-inverse: #FFFFFF;
+
+  --border: #B7D4C3;
+  --border-strong: #94BAA4;
+  --border-subtle: #C9DFD3;
+
+  --shadow-sm: 0 1px 3px rgba(22, 163, 74, 0.08);
+  --shadow-md: 0 4px 12px rgba(22, 163, 74, 0.12);
+  --shadow-lg: 0 8px 24px rgba(22, 163, 74, 0.15);
+}
+
+/* Preset 3: Sky Blue (Soft Ice Blue, Eye-Friendly Off-White) */
+[data-theme="light"][data-preset="sky"] {
+  --bg-app: #D2E2F2;
+  --bg-top-bar: #2563EB;
+  --bg-nav-rail: #DDE9F6;
+  --bg-sidebar: #EBF2FA;
+  --bg-card: #EEF5FC;
+  --bg-chat: #D3E4F4;
+  --bg-header: #EBF2FA;
+  --bg-input: #D8E6F3;
+  --bg-hover: #D9E7F4;
+  --bg-active: #C9DCED;
+  --bg-chip: #D8E6F3;
+  --bg-chip-active: #2563EB;
+  --text-chip-active: #FFFFFF;
+
+  --primary: #2563EB;
+  --primary-hover: #1D4ED8;
+  --primary-light: #60A5FA;
+  --primary-container: #D4E4F7;
+  --primary-text-on: #FFFFFF;
+
+  --bg-bubble-me: #2563EB;
+  --bg-bubble-them: #FFFFFF;
+  --text-bubble-me: #FFFFFF;
+  --text-bubble-them: #0F223A;
+
+  --text-primary: #0F223A;
+  --text-secondary: #334E68;
+  --text-muted: #627D98;
+  --text-inverse: #FFFFFF;
+
+  --border: #B5CEE6;
+  --border-strong: #92B7D6;
+  --border-subtle: #CBE0F0;
+
+  --shadow-sm: 0 1px 3px rgba(37, 99, 235, 0.08);
+  --shadow-md: 0 4px 12px rgba(37, 99, 235, 0.12);
+  --shadow-lg: 0 8px 24px rgba(37, 99, 235, 0.15);
+}
+
+/* Preset 4: Noir Monochrome */
+[data-theme="light"][data-preset="noir"] {
+  --bg-app: #D4D4D8;
+  --bg-top-bar: #27272A;
+  --bg-nav-rail: #DFDFE3;
+  --bg-sidebar: #E9E9ED;
+  --bg-card: #ECECEF;
+  --bg-chat: #D5D5DA;
+  --bg-header: #E9E9ED;
+  --bg-input: #D9D9DE;
+  --bg-hover: #D8D8DC;
+  --bg-active: #C8C8CE;
+  --bg-chip: #D9D9DE;
+  --bg-chip-active: #27272A;
+  --text-chip-active: #FFFFFF;
+
+  --primary: #27272A;
+  --primary-hover: #3F3F46;
+  --primary-light: #71717A;
+  --primary-container: #E4E4E7;
+  --primary-text-on: #FFFFFF;
+
+  --bg-bubble-me: #27272A;
+  --bg-bubble-them: #FFFFFF;
+  --text-bubble-me: #FFFFFF;
+  --text-bubble-them: #18181B;
+
+  --text-primary: #18181B;
+  --text-secondary: #3F3F46;
+  --text-muted: #71717A;
+  --text-inverse: #FFFFFF;
+
+  --border: #BFBFC6;
+  --border-strong: #A4A4AE;
+  --border-subtle: #D2D2D8;
+
+  --shadow-sm: 0 1px 3px rgba(24, 24, 27, 0.08);
+  --shadow-md: 0 4px 12px rgba(24, 24, 27, 0.12);
+  --shadow-lg: 0 8px 24px rgba(24, 24, 27, 0.16);
+}
+
+/* ------------------------------------------------------------- */
+/* Mode: DARK (Flat Black 3-Column WhatsApp Desktop Layout)      */
+/* ------------------------------------------------------------- */
+[data-theme="dark"] {
+  --bg-app: #0C1317;
+  --bg-top-bar: #1F2C34;
+  --bg-nav-rail: #111B21;     /* Kolom 1: Nav Rail Ramping Gelap */
+  --bg-sidebar: #111B21;      /* Kolom 2: Daftar Chat Gelap */
+  --bg-card: #111B21;
+  --bg-chat: #0B141A;         /* Kolom 3: Ruang Obrolan Gelap */
+  --bg-header: #111B21;
+  --bg-input: #202C33;
+  --bg-hover: #202C33;
+  --bg-active: #2A3942;
+  --bg-chip: #202C33;
+  --bg-chip-active: var(--primary);
+  --text-chip-active: #111B21;
+  --bg-bubble-them: #202C33;
+  --text-bubble-them: #E9EDEF;
+
+  --text-primary: #E9EDEF;
+  --text-secondary: #8696A0;
+  --text-muted: #667781;
+  --text-inverse: #111B21;
+
+  --border: #222D34;
+  --border-strong: #374248;
+  --border-subtle: #182229;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 2px 5px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Dark Mode Presets */
+[data-theme="dark"][data-preset="blossom"] {
+  --primary: #E56A8F;
+  --primary-hover: #D45277;
+  --primary-light: #FFB1C8;
+  --primary-container: #3B1B26;
+  --primary-text-on: #FFFFFF;
+  --bg-bubble-me: #832C4A;
+  --text-bubble-me: #FFFFFF;
+  --text-chip-active: #FFFFFF;
+}
+
+[data-theme="dark"][data-preset="sage"] {
+  --primary: #22C55E;
+  --primary-hover: #16A34A;
+  --primary-light: #86EFAC;
+  --primary-container: #143820;
+  --primary-text-on: #FFFFFF;
+  --bg-bubble-me: #005C4B;
+  --text-bubble-me: #FFFFFF;
+  --text-chip-active: #FFFFFF;
+}
+
+[data-theme="dark"][data-preset="sky"] {
+  --primary: #3B82F6;
+  --primary-hover: #2563EB;
+  --primary-light: #93C5FD;
+  --primary-container: #172B4D;
+  --primary-text-on: #FFFFFF;
+  --bg-bubble-me: #1E40AF;
+  --text-bubble-me: #FFFFFF;
+  --text-chip-active: #FFFFFF;
+}
+
+[data-theme="dark"][data-preset="noir"] {
+  --primary: #3F3F46;
+  --primary-hover: #52525B;
+  --primary-light: #71717A;
+  --primary-container: #27272A;
+  --primary-text-on: #FFFFFF;
+  --bg-bubble-me: #27272A;
+  --text-bubble-me: #F4F4F5;
+  --text-chip-active: #FFFFFF;
+}
+
+/* ------------------------------------------------------------- */
+/* Base Reset & Typography                                       */
+/* ------------------------------------------------------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Form inputs */
+input, textarea, button, select {
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  transition: all var(--transition-fast);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Animations */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 1.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-bounce {
+  animation: bounce 0.6s infinite ease-in-out;
+}
+
+/* WhatsApp-style smooth flash highlight on reply jump */
+@keyframes message-flash-highlight {
+  0% {
+    background-color: rgba(34, 197, 94, 0.42) !important;
+    box-shadow: 0 0 0 2px var(--primary), var(--shadow-md) !important;
+  }
+  65% {
+    background-color: rgba(34, 197, 94, 0.25) !important;
+    box-shadow: 0 0 0 1.5px var(--primary), var(--shadow-sm) !important;
+  }
+  100% {
+    background-color: inherit;
+    box-shadow: inherit;
+  }
+}
+
+.message-bubble-highlighted {
+  animation: message-flash-highlight 2s ease-out forwards !important;
+}
+
